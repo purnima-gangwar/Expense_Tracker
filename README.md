@@ -3,7 +3,7 @@ A simple and user-friendly Expense Tracker built using HTML, CSS, and JavaScript
 
 ## 🛠️Technologies Used
 - HTML – Structure of the application
- CSS – Styling and responsive design
+ - CSS – Styling and responsive design
  JavaScript – Functionality and transaction management
 
 # 📂 Project Structure
