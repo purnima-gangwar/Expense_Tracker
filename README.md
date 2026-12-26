@@ -12,7 +12,7 @@ A simple and user-friendly Expense Tracker built using HTML, CSS, and JavaScript
 - style.css
 - script.js
 
- ## ⚙️ How to Run
+ ## How to Run
 Clone the repository: git clone https://github.com/purnima-gangwar/Expense_Tracker.git
 - Open the project folder.
 - Open index.html in your browser.
