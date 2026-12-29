@@ -7,7 +7,7 @@ A simple and user-friendly Expense Tracker built using HTML, CSS, and JavaScript
 - JavaScript : Functionality and transaction management
 
 ## Project Structure
-## EXPENSETRACKER/
+# EXPENSETRACKER/
 - index.html
 - style.css
 - script.js
