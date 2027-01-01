@@ -1,5 +1,5 @@
 # Expense Tracker 
-A simple and user-friendly Expense Tracker built using HTML, CSS, and JavaScript to help users record, manage, and track their daily income and expenses.
+A simple and user-friendly Expense Tracker built using technologies like HTML, CSS, and JavaScript to help users record, manage, and track their daily income and expenses.
 
 ## Technologies Used
 - HTML : Structure of the application
